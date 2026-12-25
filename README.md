@@ -1,4 +1,19 @@
-# Quicksort
+# Quicksort | C++ Algorithm Demonstration
+
+An educational implementation of recursive quicksort with a last-element pivot. It prints swaps and intermediate arrays and measures execution time with the C++ standard library.
+
+The source is preserved below. To experiment, copy it into `quicksort.cpp`, compile with a C++ compiler, and run:
+
+```bash
+g++ -std=c++11 quicksort.cpp -o quicksort
+./quicksort
+```
+
+Timing in this example includes console output, so it is not a clean algorithm benchmark.
+
+## Source
+
+```cpp
 #include <iostream>
 #include <chrono>
 using namespace std;
@@ -50,3 +65,4 @@ int main() {
     cout << "\nTiempo de ejecución: " << duration.count() << " microsegundos" << endl;
     return 0;
 }
+```
